@@ -1,6 +1,6 @@
 # COSMIRA Genesis Allocation
 
-**Status: Draft proposal — no addresses or spendable allocations approved.**
+**Status: Draft proposal — maximum supply preference set to 1 billion CMR; no addresses or spendable allocations approved.**
 
 ## Objective
 
@@ -8,26 +8,28 @@ Define a deterministic, auditable method for initializing the proposed CMR suppl
 
 ## Proposed supply
 
-- Total: 1,000,000,000,000 CMR.
+- Total: 1,000,000,000 CMR (1 billion).
 - Decimals: 6.
 - Smallest unit: 0.000001 CMR.
-- Total smallest units: 1,000,000,000,000,000,000 (10^18).
+- Total smallest units: 1,000,000,000,000,000 (10^15).
+
+This replaces the earlier 1 trillion CMR proposal.
 
 ## Draft allocation schedule
 
-The percentages below are a discussion proposal only.
+The percentages below are a discussion proposal only. Amounts are recalculated for a 1 billion CMR maximum.
 
 | Category | Share | Proposed amount |
 |---|---:|---:|
-| Ecosystem development | 20% | 200,000,000,000 CMR |
-| Community distribution | 15% | 150,000,000,000 CMR |
-| Merchant/payment ecosystem | 15% | 150,000,000,000 CMR |
-| Founder/core team | 10% | 100,000,000,000 CMR |
-| Security/infrastructure | 10% | 100,000,000,000 CMR |
-| Public reserve | 10% | 100,000,000,000 CMR |
-| Public distribution | 10% | 100,000,000,000 CMR |
-| Strategic partnerships | 10% | 100,000,000,000 CMR |
-| **Total** | **100%** | **1,000,000,000,000 CMR** |
+| Ecosystem development | 20% | 200,000,000 CMR |
+| Community distribution | 15% | 150,000,000 CMR |
+| Merchant/payment ecosystem | 15% | 150,000,000 CMR |
+| Founder/core team | 10% | 100,000,000 CMR |
+| Security/infrastructure | 10% | 100,000,000 CMR |
+| Public reserve | 10% | 100,000,000 CMR |
+| Public distribution | 10% | 100,000,000 CMR |
+| Strategic partnerships | 10% | 100,000,000 CMR |
+| **Total** | **100%** | **1,000,000,000 CMR** |
 
 ## Approval gates before implementation
 
