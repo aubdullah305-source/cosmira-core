@@ -1,0 +1,20 @@
+name: COSMIRA API Gateway Checks
+on:
+  push:
+    branches:
+      - feature/cmr-node-api
+  pull_request:
+    paths:
+      - "api/**"
+      - ".github/workflows/cosmira-api-check.yml"
+jobs:
+  syntax:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Check gateway JavaScript syntax
+        working-directory: api
+        run: npm run check
