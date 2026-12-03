@@ -1,16 +1,15 @@
-# COSMIRA CMR Wallet — interface preview
+# COSMIRA Wallet — Android install preview
 
-A mobile-first progressive web app shell for the COSMIRA CMR project.
+## Fast install on Android
+1. Open the published COSMIRA Wallet HTTPS link in **Google Chrome**.
+2. Tap Chrome's **⋮** menu.
+3. Choose **Install app** or **Add to Home screen**.
+4. Confirm. COSMIRA will appear on your home screen.
 
-## Run
-Open `index.html` in a browser, or serve this folder from any static web host. On a phone, open the hosted page in Chrome and use **Add to Home screen**.
+## Important status
+This is an installable progressive web app (PWA) interface preview, not a native APK and not a live cryptocurrency wallet. It currently shows no live balance and has no connected public COSMIRA network. Send, receive and swap are disabled. Do not deposit money, enter a seed phrase, or share private keys.
 
-## Current status
-- Responsive wallet dashboard UI
-- CMR asset display (zero balance placeholder)
-- Activity empty state
-- Navigation and action feedback
-- PWA manifest and basic service worker
+The Pages workflow publishes the `app/` folder when this branch is merged to `main`. The expected GitHub Pages address is:
+`https://aubdullah305-source.github.io/cosmira-core/`
 
-## Safety and limitations
-This is an interface prototype only. It does **not** generate or store private keys, derive addresses, sign transactions, query a node, broadcast transactions, or represent a live balance. Send/receive/swap actions are deliberately unavailable. Do not deposit funds or enter seed phrases/private keys. A secure wallet requires a working COSMIRA node/API, audited key management, transaction signing, address validation, and security review.
+If GitHub Pages is not enabled for the repository, enable it in Settings → Pages → Build and deployment → Source: GitHub Actions.
