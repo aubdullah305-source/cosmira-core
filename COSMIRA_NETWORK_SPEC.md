@@ -27,8 +27,6 @@ This document turns the current COSMIRA direction into a reviewable first networ
 | DNS/fixed seeds | None | Private test network starts from explicit node addresses |
 | Public discovery | Disabled | No public seed infrastructure in this phase |
 
-Do not copy these candidate values into consensus code without confirming the exact v31.3 chain-parameter interfaces and writing collision/separation tests.
-
 ## 3. Consensus decisions still open
 
 The following must be selected explicitly and tested before a COSMIRA node can validate blocks:
@@ -46,13 +44,15 @@ The current monetary-policy draft proposes no block subsidy and fee-only miner c
 
 ## 4. Monetary values — not yet implemented
 
-Current draft proposal only:
+Current project-owner supply decision, pending implementation and validation:
 
-- Maximum supply: 1,000,000,000,000 CMR.
+- Maximum supply: 1,000,000,000 CMR (1 billion).
 - Decimal places: 6.
-- Maximum smallest units: 1,000,000,000,000,000,000 (10^18).
+- Maximum smallest units: 1,000,000,000,000,000 (10^15).
 - Proposed issuance: one-time genesis allocation.
 - Proposed later issuance: none.
+
+This replaces the previous 1 trillion CMR proposal.
 
 Before implementation, audit every monetary path: consensus validation, amount range checks, transaction serialization, fees, wallet, RPC, database, mining, and tests. A single constant change is not sufficient.
 
@@ -80,4 +80,4 @@ This file does not create a coin, genesis block, wallet, or working network. It 
 
 ## 8. Approval record
 
-No candidate parameter in this document is final. Record each decision in a versioned proposal with rationale, compatibility impact, tests, and explicit approval before activation.
+The maximum supply preference is 1 billion CMR. Other candidate parameters are not final. Record each decision in a versioned proposal with rationale, compatibility impact, tests, and explicit approval before activation.
