@@ -4,6 +4,13 @@ on:
   push:
     branches:
       - feature/bitcoin-core-base
+      - feature/cosmira-mainnet-engineering
+    paths:
+      - "scripts/bootstrap-bitcoin-core.sh"
+      - ".github/workflows/bitcoin-core-baseline.yml"
+  pull_request:
+    branches:
+      - main
     paths:
       - "scripts/bootstrap-bitcoin-core.sh"
       - ".github/workflows/bitcoin-core-baseline.yml"
