@@ -3,6 +3,7 @@ on:
   push:
     branches:
       - feature/cosmira-native-chain
+      - feature/cosmira-transactions
   pull_request:
     paths:
       - "native/**"
