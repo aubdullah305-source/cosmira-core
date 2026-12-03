@@ -1,0 +1,14 @@
+{
+  "name": "cosmira-readonly-gateway",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Read-only HTTPS gateway between the COSMIRA wallet and a local COSMIRA node",
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
