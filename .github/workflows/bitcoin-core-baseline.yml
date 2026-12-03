@@ -1,0 +1,43 @@
+name: Bitcoin Core baseline build
+
+on:
+  push:
+    branches:
+      - feature/bitcoin-core-base
+    paths:
+      - "scripts/bootstrap-bitcoin-core.sh"
+      - ".github/workflows/bitcoin-core-baseline.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  linux-build-and-unit-tests:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - name: Check out COSMIRA project
+        uses: actions/checkout@v4
+
+      - name: Install build dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y build-essential cmake python3 libboost-dev
+
+      - name: Fetch pinned Bitcoin Core source
+        run: bash scripts/bootstrap-bitcoin-core.sh
+
+      - name: Configure baseline (wallet and IPC disabled)
+        run: |
+          cmake -S vendor/bitcoin-core -B vendor/bitcoin-core/build \
+            -DCMAKE_BUILD_TYPE=Release \
+            -DBUILD_TESTS=ON \
+            -DENABLE_WALLET=OFF \
+            -DENABLE_IPC=OFF
+
+      - name: Build
+        run: cmake --build vendor/bitcoin-core/build --parallel 2
+
+      - name: Run unit tests
+        run: ctest --test-dir vendor/bitcoin-core/build --output-on-failure
