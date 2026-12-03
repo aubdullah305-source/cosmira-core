@@ -1,0 +1,20 @@
+name: COSMIRA Native Chain Tests
+on:
+  push:
+    branches:
+      - feature/cosmira-native-chain
+  pull_request:
+    paths:
+      - "native/**"
+      - ".github/workflows/cosmira-native-chain.yml"
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: "1.22"
+      - name: Run native chain tests
+        working-directory: native
+        run: go test ./...
